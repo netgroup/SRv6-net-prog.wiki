@@ -1,6 +1,4 @@
-<!---
 # SRv6 network programming in Linux
--->
 
 The “SRv6 network programming” is a new paradigm to support advanced services in IPv6 networks. It relies on the capability to compose complex network service by chaining individual functions distributed through the SRv6 network and to represent the chains with Segment Routing headers that are included in the IPv6 packet headers.
 
