@@ -8,7 +8,7 @@ The SRv6 Network Programming model is described in this [IETF draft](https://too
 
 We are implementing the SRv6 Network Programming model in a Linux kernel module, supported by a CLI based configuration application called srconf.
 
-We implemented a testbed for a SFC use case (chaining of SR-unaware VNFs using SRv6). This testbed can be easily replicated using Vagrant/VirtualBox : [[testbed description and setup|testbed-basic]].
+We implemented a [[testbed for a SFC use case (chaining of SR-unaware VNFs using SRv6)|testbed-basic]]. The testbed can be easily replicated using Vagrant/VirtualBox.
 
 ### Scientific papers, technical reports
 
