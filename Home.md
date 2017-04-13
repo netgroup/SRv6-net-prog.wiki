@@ -25,6 +25,7 @@ To appear in IEEE Conference on Network Softwarization (NetSoft 2017), Bologna, 
 
 - Cisco-maintained website about Segment Routing: http://www.segment-routing.net
 - Linux kernel implementation of Segment Routing: http://www.segment-routing.org
+- IETF draft "[SRv6 Network Programming](https://tools.ietf.org/html/draft-filsfils-spring-srv6-network-programming)", IETF 98 (March 2017) presentation [slides](https://www.ietf.org/proceedings/98/slides/slides-98-spring-srv6-network-programming-00.pdf)
 
 
 
