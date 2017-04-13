@@ -14,7 +14,7 @@ We implemented a [[testbed for a SFC use case (chaining of SR-unaware VNFs using
 
 - A. AbdelSalam, F. Clad, C. Filsfils, S. Salsano, G. Siracusano and L. Veltri  
 "[Implementation of Virtual Network Function Chaining through Segment Routing in a Linux-based NFV Infrastructure](http://arxiv.org/abs/1702.05157)",  
-To appear in IEEE Conference on Network Softwarization (NetSoft 2017), Bologna, Italy, July 2017.
+To appear in: 3rd IEEE Conference on Network Softwarization (NetSoft 2017), Bologna, Italy, July 2017.
 
 
 ### Design documents
