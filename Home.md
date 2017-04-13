@@ -1,8 +1,6 @@
 # SRv6 Network Programming in Linux
 
-The “SRv6 Network Programming” is a new paradigm to support advanced services in IPv6 networks. It relies on the capability to compose complex network service by chaining individual functions distributed through the SRv6 network and to represent the chains with Segment Routing headers that are included in the IPv6 packet headers.
-
-The SRv6 Network Programming model is described in this [IETF draft](https://tools.ietf.org/html/draft-filsfils-spring-srv6-network-programming). 
+The “SRv6 Network Programming” is a new paradigm (described in this [IETF draft](https://tools.ietf.org/html/draft-filsfils-spring-srv6-network-programming)) to support advanced services in IPv6 networks. It relies on the capability to compose complex network service by chaining individual functions distributed through the SRv6 network and to represent the chains with Segment Routing headers that are included in the IPv6 packet headers.
 
 ### srext - a Linux kernel module for the SRv6 Network Programming model
 
