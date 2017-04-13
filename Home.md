@@ -17,6 +17,14 @@ We implemented a [[testbed for a SFC use case (chaining of SR-unaware VNFs using
 To appear in IEEE Conference on Network Softwarization (NetSoft 2017), Bologna, Italy, July 2017.
 
 
-## Design documents
+### Design documents
+
+- "[Linux implementation of SRv6 Network Programming model](https://www.dropbox.com/s/ly6qnod8as8dnj0/linux-SRv6-net-prog-design-shared.pdf?dl=1)"
+
+### Useful links
+
+- Cisco-maintained website about Segment Routing: http://www.segment-routing.net
+- Linux kernel implementation of Segment Routing: http://www.segment-routing.org
+
 
 
